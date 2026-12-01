@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream-bg: #EEECDD;
+  --color-cream-surface: #F8F5E9;
+  --color-dark-brown: #39251F;
+  --color-terracotta: #A65A32;
+  --color-terracotta-dark: #8C4824;
+  --color-warm-brown: #76503D;
+  --color-ink: #30231E;
+  --color-ink-muted: #786C60;
+  --color-sand-border: #DCD3BF;
+
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #EEECDD;
+    color: #30231E;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Subtle traditional South Sulawesi (Lontara / Lipa Sabbe) geometric accent border */
+.makassar-divider {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #A65A32 0,
+    #A65A32 10px,
+    transparent 10px,
+    transparent 14px,
+    #76503D 14px,
+    #76503D 18px,
+    transparent 18px,
+    transparent 24px
+  );
+  height: 3px;
+}
+
+.makassar-diamond-bg {
+  background-image: radial-gradient(circle at 1px 1px, rgba(118, 80, 61, 0.08) 1px, transparent 0);
+  background-size: 20px 20px;
+}
